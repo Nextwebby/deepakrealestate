@@ -1,0 +1,126 @@
+.services, .content {
+    overflow: hidden;
+}
+
+.number {
+    color: #009fe1;
+}
+
+.content .card {
+    border: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.108);
+}
+
+.content .card i {
+    background-color: #009fe1;
+    color: white;
+}
+
+.content .card img {
+    height: 40vh;
+}
+
+.services-card1,
+.services-card2,
+.services-card3 {
+    opacity: 0;
+}
+
+.services-card .card .bi-key-fill,
+.services-card .card .bi-graph-up,
+.services-card .card .bi-tools {
+    color: #009fe1;
+    background-color: rgba(128, 128, 128, 0.096);
+    transition: all .5s;
+}
+
+.services-card .card:hover {
+    border: 3px solid #009fe1;
+}
+
+.services-card .card:hover .bi-key-fill,
+.services-card .card:hover .bi-graph-up,
+.services-card .card:hover .bi-tools {
+    background-color: #009fe1;
+    color: white;
+}
+
+.card-s-1-slide {
+    opacity: 0;
+    animation: typing .5s linear 1s forwards;
+}
+.card-s-2-slide {
+    opacity: 0;
+    animation: typing .5s linear 1.5s forwards;
+}
+.card-s-3-slide {
+    opacity: 0;
+    animation: typing .5s linear 2s forwards;
+}
+
+@keyframes type {
+    from { transform: translateX(-100%), scale(0); opacity: 0; }
+    to { transform: translateX(0%), scale(1); opacity: 1; }
+}
+
+.con1 .card h3,
+.con2 .card h3 {
+    position: relative;
+    color: black;
+    z-index: 1;
+    padding: 3%;
+}
+
+.con2 .card .bi-currency-rupee,
+.con1 .card .bi-house {
+    display: inline-block;
+    transform: translateX(0);
+    transition: all 2s;
+}
+
+.con1 .card h3::before,
+.con2 .card h3::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: #009fe1;
+    z-index: -1;
+    transition: all 2s;
+}
+
+.con1 .card .head {
+    transform: translateX(0);
+    transition: all 1s
+}
+
+.con1 .card:hover h3::before,
+.con2 .card:hover h3::before {
+    width: 100%;
+}
+
+.con1 .card:hover .head,
+.con2 .card:hover .head {
+    color: white !important;
+}
+
+.con1 .card:hover,
+.con2 .card:hover {
+    transform: scale(.9);
+}
+
+.con1 .card:hover .bi-house{
+    transform: translateX(510%);
+}
+
+.con2 .card:hover .bi-currency-rupee {
+    transform: translateX(430%);
+}
+
+@media (min-width: 350px) and (max-width: 992px) {
+    .con1 .card:hover .bi-house{
+        transform: translateX(480%);
+    }
+}

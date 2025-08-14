@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+    font-family: "Saira", sans-serif;
+    cursor: default;
+}
+
+.top {
+    background-color: #f8fafa;
+}
+
+.navbar .container{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.192);
+    margin-top: 2%;
+    background-color: white;
+    border-radius: 50px;
+}
+
+.get-started {
+    border: none;
+    background-color: #009fe1;
+    color: white;
+}
+
+@media (min-width: 350px) and (max-width: 992px) {
+    .navbar .container {
+        border-radius: 0px !important;
+    }
+}

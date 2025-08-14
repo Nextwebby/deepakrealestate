@@ -1,0 +1,68 @@
+.breadcrumb {
+    background-color: #f8fafa;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: gray;
+}
+
+.price, .bi {
+    color: #009fe1;
+}
+
+.property-data form li {
+    width: 13%;
+    border: 1px solid rgba(128, 128, 128, 0.437);
+    border-radius: 5px;
+    transition: all .5s;
+    cursor: pointer;
+}
+
+.property-data form li:hover {
+    background-color: #009fe1;
+    color: white;
+}
+
+.property-data .card button {
+    background-color: #009fe1;
+    color: white;
+    border: none;
+}
+
+.profile {
+    background-color: rgba(174, 173, 173, 0.148);
+}
+
+.profile img {
+    width: 10%;
+    border-radius: 50%;
+}
+
+.box {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.101);
+    height: fit-content;
+}
+
+.shake-icon {
+    display: inline-block;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-2px); }
+    50% { transform: translateX(2px); }
+    75% { transform: translateX(-2px); }
+    100% { transform: translateX(0); }
+}
+
+.shake-icon:hover {
+    animation: shake 1s ease-in-out infinite;
+}
+
+.fpro:hover {
+    cursor: pointer;
+    transition: all .5s;
+    background-color: #009fe1;
+    color: white;
+}
